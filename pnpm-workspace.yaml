@@ -1,0 +1,11 @@
+packages:
+  - frontend/apps/*
+  - frontend/packages/*
+  - backend/bff/*
+  - backend/platform/apps/*
+  - backend/platform/modules/*
+  - backend/platform/packages/*
+  - backend/services/*
+  - backend/packages/*
+  - contracts/*
+  - shared/*

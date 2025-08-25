@@ -1,0 +1,13 @@
+node_modules/
+pnpm-lock.yaml
+npm-debug.log*
+yarn-error.log*
+.env*
+.next/
+dist/
+coverage/
+.cache/
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json

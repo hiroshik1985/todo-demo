@@ -1,0 +1,9 @@
+{
+  "name": "ai-coding-todo-label-sample",
+  "private": true,
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "codegen": "buf generate && graphql-codegen",
+    "test": "vitest run"
+  }
+}
